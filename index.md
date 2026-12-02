@@ -12,3 +12,11 @@ An analysis of PM2.5 air pollution in New York City using Python, pandas, and de
 
 Explore the mean, median, mode, and changes in air pollution over time.
 :::
+
+:::{card} Project 2: Air Quality and Political Governance in the United States
+:link: ./project_2.ipynb
+
+An analysis of the relationship between air quality and governors' political affiliations across all 50 U.S. states in 2024.
+
+Explore EPA air quality data and political affiliations using Python, pandas, and interactive Plotly visualizations.
+:::
