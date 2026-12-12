@@ -20,3 +20,11 @@ An analysis of the relationship between air quality and governors' political aff
 
 Explore EPA air quality data and political affiliations using Python, pandas, and interactive Plotly visualizations.
 :::
+
+:::{card} Project 3: NYC Heat Vulnerability and Street Tree Distribution
+:link: ./project_3.ipynb
+
+An analysis of the relationship between neighborhood heat vulnerability and street tree distribution across New York City.
+
+Explore environmental inequality and urban heat vulnerability using Python, pandas, and NYC Open Data.
+:::
