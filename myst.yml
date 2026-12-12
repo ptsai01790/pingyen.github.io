@@ -14,6 +14,7 @@ project:
     - file: project1.ipynb
     - file: project_2.ipynb
     - file: project_3.ipynb
+            title: "Project 3: NYC Heat Vulnerability and Street Tree Distribution"
 
 
 site:
